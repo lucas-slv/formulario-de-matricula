@@ -1,6 +1,6 @@
 .dropzone {
-  border: 1px var(--stroke-default) dashed;
-  border-width: 3px;
+  border: 2px dashed transparent;
+  outline: 1px var(--stroke-default) dashed;
   border-radius: 0.5rem;
   display: grid;
   justify-items: center;
